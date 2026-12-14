@@ -1,0 +1,2 @@
+# The build script has to keep Unix line endings, also when cloned on Windows.
+*.sh text eol=lf
